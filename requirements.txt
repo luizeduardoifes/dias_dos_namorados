@@ -2,4 +2,7 @@ streamlit
 qrcode[pil]
 Pillow
 pillow_heif
-pygame
+base64
+pathlib
+PIL
+io
